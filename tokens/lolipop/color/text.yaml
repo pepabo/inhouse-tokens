@@ -3,7 +3,7 @@ color:
     base:
       light:
         high_emphasis:
-          value: '{color.semantic.neutral.900.value}'
+          value: '{color.primitive.black.1000.value}'
           attributes:
             category: color
             type: text
