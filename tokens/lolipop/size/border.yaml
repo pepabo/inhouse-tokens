@@ -78,7 +78,7 @@ size:
         type: border
         item: checkbox
     focus-ring:
-      value: "{size.border.base.xl.value}"
+      value: "{size.border.base.l.value}"
       attributes:
         category: size
         type: border
