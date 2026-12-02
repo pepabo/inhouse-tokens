@@ -26,7 +26,7 @@ color:
             subitem: dark
       brand:
         base:
-          value: '{color.primitive.lolipop-blue.600.value}'
+          value: '{color.semantic.neutral.900.value}'
           attributes:
             category: color
             type: background
@@ -34,7 +34,7 @@ color:
             subitem: brand
       accent:
         base:
-          value: '{color.primitive.lolipop-blue.100.value}'
+          value: '{color.semantic.neutral.100.value}'
           attributes:
             category: color
             type: background
