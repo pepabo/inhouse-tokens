@@ -3,33 +3,21 @@ color:
     base:
       light:
         high_emphasis:
-          value:
-            r: 20
-            g: 20
-            b: 20
-            a: 0.3
+          value: '{color.semantic.neutral.300.value}'
           attributes:
             category: color
             type: border
             item: base
             subitem: light
         mid_emphasis:
-          value:
-            r: 20
-            g: 20
-            b: 20
-            a: 0.2
+          value: '{color.semantic.neutral.200.value}'
           attributes:
             category: color
             type: border
             item: base
             subitem: light
         low_emphasis:
-          value:
-            r: 20
-            g: 20
-            b: 20
-            a: 0.1
+          value: '{color.semantic.neutral.100.value}'
           attributes:
             category: color
             type: border
