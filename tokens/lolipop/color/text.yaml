@@ -67,7 +67,7 @@ color:
             item: base
             subitem: light
         interactive:
-          value: '{color.implication.interactive.600.value}'
+          value: '{color.semantic.neutral.900.value}'
           attributes:
             category: color
             type: text
