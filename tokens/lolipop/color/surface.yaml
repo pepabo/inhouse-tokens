@@ -25,21 +25,21 @@ color:
             subitem: light
       dark:
         primary:
-          value: '{color.primitive.gray.800.value}'
+          value: '{color.semantic.neutral.900.value}'
           attributes:
             category: color
             type: surface
             item: base
             subitem: light
         secondary:
-          value: '{color.primitive.gray.700.value}'
+          value: '{color.semantic.neutral.800.value}'
           attributes:
             category: color
             type: surface
             item: base
             subitem: light
         tertiary:
-          value: '{color.primitive.gray.600.value}'
+          value: '{color.semantic.neutral.700.value}'
           attributes:
             category: color
             type: surface

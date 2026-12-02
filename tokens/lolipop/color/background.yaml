@@ -18,7 +18,7 @@ color:
             subitem: light
       dark:
         base:
-          value: '{color.primitive.gray.800.value}'
+          value: '{color.semantic.neutral.900.value}'
           attributes:
             category: color
             type: background
