@@ -144,14 +144,14 @@ color:
           item: checkbox
           state: enabled
       selected:
-        value: '{color.primitive.blue.800.value}'
+        value: '{color.button.base.neutral.value}'
         attributes:
           category: color
           type: surface
           item: checkbox
           state: selected
       mixed:
-        value: '{color.primitive.blue.800.value}'
+        value: '{color.button.base.neutral.value}'
         attributes:
           category: color
           type: surface
@@ -196,7 +196,7 @@ color:
           item: radio
           state: enabled
       selected:
-        value: '{color.primitive.blue.800.value}'
+        value: '{color.button.base.neutral.value}'
         attributes:
           category: color
           type: surface
