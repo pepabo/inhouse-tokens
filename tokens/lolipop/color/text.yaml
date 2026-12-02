@@ -297,7 +297,7 @@ color:
           item: radio
           subitem: enabled
       selected:
-        value: '{color.text.base.light.interactive.value}'
+        value: '{color.button.base.neutral.value}'
         attributes:
           category: color
           type: text
