@@ -16,7 +16,7 @@ color:
           item: base
           subitem: negative
       interactive:
-        value: '{color.semantic.neutral.900.value}'
+        value: '{color.primitive.blue.800.value}'
         attributes:
           category: color
           type: button
