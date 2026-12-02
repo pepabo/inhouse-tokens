@@ -4,9 +4,9 @@ color:
       light:
         enabled:
           value:
-            r: 0
-            g: 0
-            b: 0
+            r: 20
+            g: 20
+            b: 20
             a: 0
           attributes:
             category: color
@@ -16,9 +16,9 @@ color:
             state: enabled
         hover:
           value:
-            r: 0
-            g: 0
-            b: 0
+            r: 20
+            g: 20
+            b: 20
             a: 0.04
           attributes:
             category: color
@@ -28,9 +28,9 @@ color:
             state: hover
         active:
           value:
-            r: 0
-            g: 0
-            b: 0
+            r: 20
+            g: 20
+            b: 20
             a: 0.12
           attributes:
             category: color
@@ -40,9 +40,9 @@ color:
             state: active
         focused:
           value:
-            r: 0
-            g: 0
-            b: 0
+            r: 20
+            g: 20
+            b: 20
             a: 0.12
           attributes:
             category: color
@@ -53,8 +53,8 @@ color:
         selected:
           value:
             r: 20
-            g: 145
-            b: 233
+            g: 20
+            b: 20
             a: 0.08
           attributes:
             category: color
@@ -65,8 +65,8 @@ color:
         mixed:
           value:
             r: 20
-            g: 145
-            b: 233
+            g: 20
+            b: 20
             a: 0.08
           attributes:
             category: color
@@ -77,8 +77,8 @@ color:
         activated:
           value:
             r: 20
-            g: 145
-            b: 233
+            g: 20
+            b: 20
             a: 0.12
           attributes:
             category: color
@@ -88,9 +88,9 @@ color:
             state: activated
         dragged:
           value:
-            r: 0
-            g: 0
-            b: 0
+            r: 20
+            g: 20
+            b: 20
             a: 0.08
           attributes:
             category: color
@@ -100,9 +100,9 @@ color:
             state: dragged
         disabled:
           value:
-            r: 0
-            g: 0
-            b: 0
+            r: 20
+            g: 20
+            b: 20
             a: 0
           attributes:
             category: color
