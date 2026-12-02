@@ -188,7 +188,7 @@ color:
             subitem: white
             state: enabled
         activated:
-          value: '{color.text.base.light.informative.value}'
+          value: '{color.button.base.neutral.value}'
           attributes:
             category: color
             type: text
@@ -251,7 +251,7 @@ color:
             item: interactive-list
             subitem: edge-element
         activated:
-          value: '{color.semantic.informative.500.value}'
+          value: '{color.button.base.neutral.value}'
           attributes:
             category: color
             type: text
@@ -267,7 +267,7 @@ color:
               item: interactive-list
               subitem: body
           activated:
-            value: '{color.semantic.informative.500.value}'
+            value: '{color.button.base.neutral.value}'
             attributes:
               category: color
               type: text
@@ -282,7 +282,7 @@ color:
               item: interactive-list
               subitem: body
           activated:
-            value: '{color.semantic.informative.500.value}'
+            value: '{color.button.base.neutral.value}'
             attributes:
               category: color
               type: text
