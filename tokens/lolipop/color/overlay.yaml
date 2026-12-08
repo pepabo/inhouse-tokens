@@ -23,11 +23,7 @@ color:
             subitem: light
             state: hover
         active:
-          value:
-            r: 65
-            g: 55
-            b: 53
-            a: 0.12
+          value: '{color.semantic.neutral.200.value}'
           attributes:
             category: color
             type: overlay
@@ -67,11 +63,7 @@ color:
             subitem: light
             state: mixed
         activated:
-          value:
-            r: 65
-            g: 55
-            b: 53
-            a: 0.12
+          value: '{color.semantic.neutral.200.value}'
           attributes:
             category: color
             type: overlay
