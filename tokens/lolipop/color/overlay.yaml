@@ -4,9 +4,9 @@ color:
       light:
         enabled:
           value:
-            r: 0
-            g: 0
-            b: 0
+            r: 65
+            g: 55
+            b: 53
             a: 0
           attributes:
             category: color
@@ -15,11 +15,7 @@ color:
             subitem: light
             state: enabled
         hover:
-          value:
-            r: 0
-            g: 0
-            b: 0
-            a: 0.04
+          value: '{color.semantic.neutral.50.value}'
           attributes:
             category: color
             type: overlay
@@ -27,11 +23,7 @@ color:
             subitem: light
             state: hover
         active:
-          value:
-            r: 0
-            g: 0
-            b: 0
-            a: 0.12
+          value: '{color.semantic.neutral.200.value}'
           attributes:
             category: color
             type: overlay
@@ -40,9 +32,9 @@ color:
             state: active
         focused:
           value:
-            r: 0
-            g: 0
-            b: 0
+            r: 65
+            g: 55
+            b: 53
             a: 0.12
           attributes:
             category: color
@@ -51,11 +43,7 @@ color:
             subitem: light
             state: focused
         selected:
-          value:
-            r: 20
-            g: 145
-            b: 233
-            a: 0.08
+          value: '{color.semantic.neutral.100.value}'
           attributes:
             category: color
             type: overlay
@@ -64,9 +52,9 @@ color:
             state: selected
         mixed:
           value:
-            r: 20
-            g: 145
-            b: 233
+            r: 65
+            g: 55
+            b: 53
             a: 0.08
           attributes:
             category: color
@@ -75,11 +63,7 @@ color:
             subitem: light
             state: mixed
         activated:
-          value:
-            r: 20
-            g: 145
-            b: 233
-            a: 0.12
+          value: '{color.semantic.neutral.200.value}'
           attributes:
             category: color
             type: overlay
@@ -88,9 +72,9 @@ color:
             state: activated
         dragged:
           value:
-            r: 0
-            g: 0
-            b: 0
+            r: 65
+            g: 55
+            b: 53
             a: 0.08
           attributes:
             category: color
@@ -100,9 +84,9 @@ color:
             state: dragged
         disabled:
           value:
-            r: 0
-            g: 0
-            b: 0
+            r: 65
+            g: 55
+            b: 53
             a: 0
           attributes:
             category: color
@@ -128,7 +112,7 @@ color:
             r: 255
             g: 255
             b: 255
-            a: 0.08
+            a: 0.16
           attributes:
             category: color
             type: overlay
