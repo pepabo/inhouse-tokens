@@ -106,7 +106,7 @@ color:
         type: border
         item: avatar
     interactive-list:
-      value: '{color.border.base.light.mid_emphasis.value}'
+      value: '{color.border.base.light.low_emphasis.value}'
       attributes:
         category: color
         type: border
@@ -120,14 +120,14 @@ color:
           item: interactive-table
           subitem: header
       data:
-        value: '{color.border.base.light.mid_emphasis.value}'
+        value: '{color.border.base.light.low_emphasis.value}'
         attributes:
           category: color
           type: border
           item: interactive-table
           subitem: data
     side-navigation:
-      value: '{color.border.base.light.mid_emphasis.value}'
+      value: '{color.border.base.light.low_emphasis.value}'
       attributes:
         category: color
         type: border
