@@ -90,7 +90,7 @@ color:
             item: base
             subitem: accent
     avatar:
-      value: '{color.surface.base.light.secondary.value}'
+      value: '{color.semantic.neutral.500.value}'
       attributes:
         category: color
         type: surface
