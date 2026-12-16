@@ -93,11 +93,7 @@ color:
             subitem: light
       dark:
         high_emphasis:
-          value:
-            r: 255
-            g: 255
-            b: 255
-            a: 1
+          value: '{color.primitive.gray.50.value}'
           attributes:
             category: color
             type: text
@@ -105,10 +101,10 @@ color:
             subitem: dark
         mid_emphasis:
           value:
-            r: 255
-            g: 255
-            b: 255
-            a: 0.6
+            r: 242
+            g: 243
+            b: 248
+            a: 0.7
           attributes:
             category: color
             type: text
@@ -116,10 +112,10 @@ color:
             subitem: dark
         low_emphasis:
           value:
-            r: 255
-            g: 255
-            b: 255
-            a: 0.3
+            r: 242
+            g: 243
+            b: 248
+            a: 0.38
           attributes:
             category: color
             type: text
