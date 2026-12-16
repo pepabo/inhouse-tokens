@@ -248,7 +248,7 @@ color:
             state: disabled
       negative:
         enabled:
-          value: "{color.semantic.negative.50.value}"
+          value: "{color.semantic.negative.900.value}"
           attributes:
             category: color
             type: surface
@@ -256,7 +256,7 @@ color:
             subitem: negative
             state: enabled
         hover:
-          value: "{color.semantic.negative.100.value}"
+          value: "{color.semantic.negative.800.value}"
           attributes:
             category: color
             type: surface
@@ -264,7 +264,7 @@ color:
             subitem: negative
             state: hover
         focused:
-          value: "{color.primitive.white.1000.value}"
+          value: "{color.surface.base.dark.primary.value}"
           attributes:
             category: color
             type: surface
@@ -272,7 +272,7 @@ color:
             subitem: negative
             state: focused
         disabled:
-          value: "{color.semantic.negative.200.value}"
+          value: "{color.semantic.negative.900.value}"
           attributes:
             category: color
             type: surface
