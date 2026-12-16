@@ -236,7 +236,7 @@ color:
           state: mixed
     interactive-list:
       title:
-        value: '{color.text.base.light.high_emphasis.value}'
+        value: '{color.text.base.dark.high_emphasis.value}'
         attributes:
           category: color
           type: text
@@ -244,7 +244,7 @@ color:
           subitem: title
       edge-element:
         enabled:
-          value: '{color.text.base.light.high_emphasis.value}'
+          value: '{color.text.base.dark.high_emphasis.value}'
           attributes:
             category: color
             type: text
@@ -260,7 +260,7 @@ color:
       body:
         title:
           enabled:
-            value: '{color.text.base.light.high_emphasis.value}'
+            value: '{color.text.base.dark.high_emphasis.value}'
             attributes:
               category: color
               type: text
@@ -275,7 +275,7 @@ color:
               subitem: body
         description:
           enabled:
-            value: '{color.text.base.light.mid_emphasis.value}'
+            value: '{color.text.base.dark.mid_emphasis.value}'
             attributes:
               category: color
               type: text
