@@ -1,6 +1,6 @@
 {
   "name": "@pepabo-inhouse/tokens",
-  "version": "2.11.0",
+  "version": "2.12.0",
   "description": "Inhouse tokens",
   "files": [
     "build/"
