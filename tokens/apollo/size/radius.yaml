@@ -2,21 +2,21 @@ size:
   radius:
     base:
       m:
-        value: '{size.scale.4.value}'
+        value: '{size.scale.8.value}'
         attributes:
           category: size
           type: radius
           item: base
           subitem: m
       l:
-        value: '{size.scale.8.value}'
+        value: '{size.scale.16.value}'
         attributes:
           category: size
           type: radius
           item: base
           subitem: l
       xl:
-        value: '{size.scale.12.value}'
+        value: '{size.scale.24.value}'
         attributes:
           category: size
           type: radius
@@ -52,7 +52,7 @@ size:
           item: avatar
           subitem: l
     button:
-      value: '{size.radius.base.m.value}'
+      value: '{size.radius.base.l.value}'
       attributes:
         category: size
         type: radius
