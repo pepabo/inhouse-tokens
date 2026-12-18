@@ -2,7 +2,7 @@ size:
   radius:
     base:
       m:
-        value: '{size.scale.4.value}'
+        value: '{size.scale.8.value}'
         attributes:
           category: size
           type: radius
