@@ -52,7 +52,7 @@ size:
           item: avatar
           subitem: l
     button:
-      value: '{size.radius.base.m.value}'
+      value: '{size.scale.16.value}'
       attributes:
         category: size
         type: radius
