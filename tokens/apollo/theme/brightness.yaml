@@ -1,0 +1,8 @@
+theme:
+  brightness:
+    default:
+      value: dark
+      attributes:
+        category: theme
+        type: brightness
+        item: default

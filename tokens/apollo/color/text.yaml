@@ -93,11 +93,7 @@ color:
             subitem: light
       dark:
         high_emphasis:
-          value:
-            r: 255
-            g: 255
-            b: 255
-            a: 1
+          value: '{color.primitive.gray.50.value}'
           attributes:
             category: color
             type: text
@@ -105,10 +101,10 @@ color:
             subitem: dark
         mid_emphasis:
           value:
-            r: 255
-            g: 255
-            b: 255
-            a: 0.6
+            r: 242
+            g: 243
+            b: 248
+            a: 0.7
           attributes:
             category: color
             type: text
@@ -116,10 +112,10 @@ color:
             subitem: dark
         low_emphasis:
           value:
-            r: 255
-            g: 255
-            b: 255
-            a: 0.3
+            r: 242
+            g: 243
+            b: 248
+            a: 0.38
           attributes:
             category: color
             type: text
@@ -240,7 +236,7 @@ color:
           state: mixed
     interactive-list:
       title:
-        value: '{color.text.base.light.high_emphasis.value}'
+        value: '{color.text.base.dark.high_emphasis.value}'
         attributes:
           category: color
           type: text
@@ -248,7 +244,7 @@ color:
           subitem: title
       edge-element:
         enabled:
-          value: '{color.text.base.light.high_emphasis.value}'
+          value: '{color.text.base.dark.high_emphasis.value}'
           attributes:
             category: color
             type: text
@@ -264,7 +260,7 @@ color:
       body:
         title:
           enabled:
-            value: '{color.text.base.light.high_emphasis.value}'
+            value: '{color.text.base.dark.high_emphasis.value}'
             attributes:
               category: color
               type: text
@@ -279,7 +275,7 @@ color:
               subitem: body
         description:
           enabled:
-            value: '{color.text.base.light.mid_emphasis.value}'
+            value: '{color.text.base.dark.mid_emphasis.value}'
             attributes:
               category: color
               type: text
@@ -310,7 +306,7 @@ color:
     field:
       neutral:
         enabled:
-          value: "{color.semantic.neutral.800.value}"
+          value: "{color.semantic.neutral.50.value}"
           attributes:
             category: color
             type: text
@@ -318,7 +314,7 @@ color:
             subitem: neutral
             state: enabled
         hover:
-          value: "{color.semantic.neutral.800.value}"
+          value: "{color.semantic.neutral.50.value}"
           attributes:
             category: color
             type: text
@@ -326,7 +322,7 @@ color:
             subitem: neutral
             state: hover
         focused:
-          value: "{color.semantic.neutral.800.value}"
+          value: "{color.semantic.neutral.50.value}"
           attributes:
             category: color
             type: text
@@ -334,7 +330,7 @@ color:
             subitem: neutral
             state: focused
         disabled:
-          value: "{color.semantic.neutral.600.value}"
+          value: "{color.semantic.neutral.400.value}"
           attributes:
             category: color
             type: text
@@ -343,7 +339,7 @@ color:
             state: disabled
       negative:
         enabled:
-          value: "{color.semantic.negative.800.value}"
+          value: "{color.semantic.negative.100.value}"
           attributes:
             category: color
             type: text
@@ -351,7 +347,7 @@ color:
             subitem: negative
             state: enabled
         hover:
-          value: "{color.semantic.negative.800.value}"
+          value: "{color.semantic.negative.100.value}"
           attributes:
             category: color
             type: text
@@ -359,7 +355,7 @@ color:
             subitem: negative
             state: hover
         focused:
-          value: "{color.semantic.negative.800.value}"
+          value: "{color.semantic.negative.100.value}"
           attributes:
             category: color
             type: text
@@ -367,7 +363,7 @@ color:
             subitem: negative
             state: focused
         disabled:
-          value: "{color.semantic.negative.600.value}"
+          value: "{color.semantic.negative.300.value}"
           attributes:
             category: color
             type: text

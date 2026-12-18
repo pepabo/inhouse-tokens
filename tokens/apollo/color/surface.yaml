@@ -25,21 +25,21 @@ color:
             subitem: light
       dark:
         primary:
-          value: '{color.primitive.gray.800.value}'
+          value: '{color.primitive.black.1000.value}'
           attributes:
             category: color
             type: surface
             item: base
             subitem: light
         secondary:
-          value: '{color.primitive.gray.700.value}'
+          value: '{color.primitive.gray.900.value}'
           attributes:
             category: color
             type: surface
             item: base
             subitem: light
         tertiary:
-          value: '{color.primitive.gray.600.value}'
+          value: '{color.primitive.gray.800.value}'
           attributes:
             category: color
             type: surface
@@ -90,7 +90,7 @@ color:
             item: base
             subitem: accent
     avatar:
-      value: '{color.surface.base.light.secondary.value}'
+      value: '{color.semantic.neutral.500.value}'
       attributes:
         category: color
         type: surface
@@ -137,7 +137,7 @@ color:
               subitem: scrim
     checkbox:
       enabled:
-        value: '{color.surface.base.light.primary.value}'
+        value: '{color.surface.base.dark.primary.value}'
         attributes:
           category: color
           type: surface
@@ -189,7 +189,7 @@ color:
           subitem: indicator
     radio:
       enabled:
-        value: '{color.surface.base.light.primary.value}'
+        value: '{color.surface.base.dark.primary.value}'
         attributes:
           category: color
           type: surface
@@ -215,7 +215,7 @@ color:
     field:
       neutral:
         enabled:
-          value: "{color.semantic.neutral.50.value}"
+          value: "{color.surface.base.dark.primary.value}"
           attributes:
             category: color
             type: surface
@@ -223,7 +223,7 @@ color:
             subitem: neutral
             state: enabled
         hover:
-          value: "{color.semantic.neutral.100.value}"
+          value: "{color.semantic.neutral.900.value}"
           attributes:
             category: color
             type: surface
@@ -231,7 +231,7 @@ color:
             subitem: neutral
             state: hover
         focused:
-          value: "{color.primitive.white.1000.value}"
+          value: "{color.surface.base.dark.primary.value}"
           attributes:
             category: color
             type: surface
@@ -239,7 +239,7 @@ color:
             subitem: neutral
             state: focused
         disabled:
-          value: "{color.semantic.neutral.200.value}"
+          value: "{color.semantic.neutral.900.value}"
           attributes:
             category: color
             type: surface
@@ -248,7 +248,7 @@ color:
             state: disabled
       negative:
         enabled:
-          value: "{color.semantic.negative.50.value}"
+          value: "{color.semantic.negative.900.value}"
           attributes:
             category: color
             type: surface
@@ -256,7 +256,7 @@ color:
             subitem: negative
             state: enabled
         hover:
-          value: "{color.semantic.negative.100.value}"
+          value: "{color.semantic.negative.800.value}"
           attributes:
             category: color
             type: surface
@@ -264,7 +264,7 @@ color:
             subitem: negative
             state: hover
         focused:
-          value: "{color.primitive.white.1000.value}"
+          value: "{color.surface.base.dark.primary.value}"
           attributes:
             category: color
             type: surface
@@ -272,7 +272,7 @@ color:
             subitem: negative
             state: focused
         disabled:
-          value: "{color.semantic.negative.200.value}"
+          value: "{color.semantic.negative.900.value}"
           attributes:
             category: color
             type: surface

@@ -118,28 +118,28 @@ color:
         type: border
         item: avatar
     interactive-list:
-      value: '{color.border.base.light.mid_emphasis.value}'
+      value: '{color.border.base.dark.mid_emphasis.value}'
       attributes:
         category: color
         type: border
         item: interactive-list
     interactive-table:
       header:
-        value: '{color.border.base.light.high_emphasis.value}'
+        value: '{color.border.base.dark.high_emphasis.value}'
         attributes:
           category: color
           type: border
           item: interactive-table
           subitem: header
       data:
-        value: '{color.border.base.light.mid_emphasis.value}'
+        value: '{color.border.base.dark.mid_emphasis.value}'
         attributes:
           category: color
           type: border
           item: interactive-table
           subitem: data
     side-navigation:
-      value: '{color.border.base.light.mid_emphasis.value}'
+      value: '{color.border.base.dark.mid_emphasis.value}'
       attributes:
         category: color
         type: border
@@ -147,7 +147,7 @@ color:
     field:
       neutral:
         enabled:
-          value: "{color.semantic.neutral.400.value}"
+          value: "{color.semantic.neutral.500.value}"
           attributes:
             category: color
             type: border
@@ -155,7 +155,7 @@ color:
             subitem: neutral
             state: enabled
         hover:
-          value: "{color.semantic.neutral.600.value}"
+          value: "{color.semantic.neutral.300.value}"
           attributes:
             category: color
             type: border
@@ -163,7 +163,7 @@ color:
             subitem: neutral
             state: hover
         focused:
-          value: "{color.semantic.neutral.700.value}"
+          value: "{color.semantic.neutral.50.value}"
           attributes:
             category: color
             type: border
@@ -171,7 +171,7 @@ color:
             subitem: neutral
             state: focused
         disabled:
-          value: "{color.semantic.neutral.400.value}"
+          value: "{color.semantic.neutral.500.value}"
           attributes:
             category: color
             type: border
