@@ -29,3 +29,25 @@ color:
           type: button
           item: base
           subitem: favorite
+    dark:
+      neutral:
+        value: '{color.button.base.neutral.value}'
+        attributes:
+          category: color
+          type: button
+          item: dark
+          subitem: neutral
+      negative:
+        value: '{color.button.base.negative.value}'
+        attributes:
+          category: color
+          type: button
+          item: dark
+          subitem: negative
+      interactive:
+        value: '{color.button.base.interactive.value}'
+        attributes:
+          category: color
+          type: button
+          item: dark
+          subitem: interactive
